@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+*.log
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
